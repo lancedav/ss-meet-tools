@@ -4,8 +4,18 @@ Public home for **SportSystems Meet Tools** tester builds and feedback.
 
 - **Downloads:** use [Releases](https://github.com/lancedav/ss-meet-tools/releases)
 - **Problems / ideas:** open an [Issue](https://github.com/lancedav/ss-meet-tools/issues)
+- **Quick-start PDF:** on each release, open `SportSystems-Meet-Tools-Guide.pdf` (any PDF reader)
 
 Source code stays in a private repository. This repo is for organisers and testers only.
+
+## What to download
+
+On a release page, download:
+
+1. `V53MeetTools-*.zip` — the program
+2. `SportSystems-Meet-Tools-Guide.pdf` — how to install and use it
+
+**Ignore** GitHub’s automatic `Source code (zip)` / `Source code (tar.gz)` links. Those only contain this README text file, not the app.
 
 ## Latest build
 
