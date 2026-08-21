@@ -69,6 +69,13 @@ def main() -> None:
     para("4. Fix anything needed (meet code, city, age-at, fees, Points...).")
     para('5. Tick "Also write .ENT files" if you want entry files, then Build Current Meet.')
 
+    heading("Blank meet (no PDF)")
+    para(
+        'Use "Blank meet (type details)..." on Home or Build when you have no '
+        "conditions pack. Fill the pink fields, edit sessions and events "
+        "(age From/To, HDW ages, heats/finals), then Build Current Meet."
+    )
+
     heading("Feedback / problems")
     para("Open an issue at:")
     para("    https://github.com/lancedav/ss-meet-tools/issues")

@@ -4,6 +4,23 @@ Tester builds for meet organisers. Download zips from [Releases](https://github.
 
 ---
 
+## 0.35 — 2026-08-21
+
+### Blank meet (type from scratch)
+- **Blank meet (type details)…** on Home/Build — no conditions PDF required
+- Session and event editors for dates, venues, and full schedule typing
+- Event age **From / To** (09 alone → 0909; 09+12 → 0912; To=OV → 09 and over); **OP** → OPEN
+- Suggested SportSystems-style titles (single ages as `9 Yrs`, not `09/09`)
+- Distance/stroke/round dropdowns; **Next event other gender**; heats ↔ finals linking on build
+- Pool type **SC / LC**; meet year defaults to current year; meet code guessed from title
+- **HDW ages…** editor (From/To bands); auto-expand from event ages when empty
+- **Save / Load template** for typed meets; clearer Build layout (**View log…** popup)
+
+### Other
+- Tester expiry unchanged: **19 September 2026**
+
+---
+
 ## 0.34 — 2026-08-21
 
 ### Split packs (3 files)
