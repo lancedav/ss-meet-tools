@@ -4,6 +4,19 @@ Tester builds for meet organisers. Download zips from [Releases](https://github.
 
 ---
 
+## 0.36 — 2026-08-22
+
+### Build page
+- Opening **Build v5.3 Meet** from Home **imports automatically** when the files changed (no extra Import click; you should not see the previous meet)
+- **Basic** view (default): meet name, venue, pool type, lanes, level, session/event summary, problems if any, **Build Meet**
+- **Advanced** view: paths, SEF/QTF, Conv / Masters / Edit times, fees, HDW list, extra tools
+- **Settings**: your defaults for Conv / Masters / Edit times, pool, lanes, level, Basic vs Advanced (document values still win)
+
+### Other
+- Tester expiry unchanged: **19 September 2026**
+
+---
+
 ## 0.35 — 2026-08-21
 
 ### Blank meet (type from scratch)

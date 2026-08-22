@@ -61,13 +61,13 @@ def main() -> None:
 
     heading("Typical use - Build v5.3 Meet")
     para("1. On Home, set your shared conditions PDF/Word and output folder.")
-    para("2. Open Build v5.3 Meet.")
+    para("2. Open Build v5.3 Meet - the files are imported automatically.")
     para(
-        "3. Review the coloured fields: pink = missing, amber = guessed, "
-        "white = from the document."
+        "3. Basic view shows name, venue, pool, lanes, level, and any problems. "
+        "Switch View to Advanced for paths and extra options."
     )
-    para("4. Fix anything needed (meet code, city, age-at, fees, Points...).")
-    para('5. Tick "Also write .ENT files" if you want entry files, then Build Current Meet.')
+    para("4. Fix anything needed, then Build Meet.")
+    para("5. Settings (from Home) stores your Conv / Masters / Edit times defaults.")
 
     heading("Blank meet (no PDF)")
     para(
