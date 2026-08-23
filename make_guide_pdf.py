@@ -39,7 +39,7 @@ def main() -> None:
 
     heading("What to download")
     para("On the GitHub release page, download ONLY:")
-    para("    V53MeetTools-0.30.zip")
+    para("    V53MeetTools-*.zip  (the version in the release title)")
     para(
         'Ignore "Source code (zip)" and "Source code (tar.gz)". '
         "Those are automatic GitHub archives of this downloads page "
@@ -47,10 +47,10 @@ def main() -> None:
     )
 
     heading("Install / run")
-    para("1. Unzip V53MeetTools-0.30.zip")
+    para("1. Unzip V53MeetTools-*.zip")
     para("2. Double-click V53MeetTools.exe (Python is not required)")
     para("3. First launch may take a few seconds. Allow it if Windows or antivirus asks.")
-    para("4. The window title shows the version (e.g. v0.30).")
+    para("4. The window title shows the version (e.g. v0.38).")
 
     heading("Tester expiry")
     para(

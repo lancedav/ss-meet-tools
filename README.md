@@ -1,4 +1,4 @@
-﻿# SportSystems Meet Tools - downloads & issues
+# SportSystems Meet Tools - downloads & issues
 
 Public home for **SportSystems Meet Tools** tester builds and feedback.
 
@@ -28,7 +28,7 @@ The exe is a **time-limited tester build** (expires **19 September 2026**). It n
 
 Please include:
 
-1. Build version (shown in the window title, e.g. v0.36)
+1. Build version (shown in the window title, e.g. v0.38)
 2. What you were doing (which meet / conditions file if possible)
 3. What went wrong (screenshot of the Review pane helps)
 

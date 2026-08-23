@@ -4,6 +4,24 @@ Tester builds for meet organisers. Download zips from [Releases](https://github.
 
 ---
 
+## 0.38 — 2026-08-23
+
+### Build / import
+- Incoming **.sef** is treated as the source of truth for meet code, course (SC/LC), and qualifying from/to
+- **Edit times** is **N** when the conditions say times come from the rankings database, and for licensed Level 1 and Level 2 meets (Level 3/4 and masters can still be Y)
+- Accepted entry levels are **combinations** of Level 1–4 (checkboxes). Licence level and entry filter are no longer mixed up
+- HDW age bands and event ages such as **09OV**; Individual Medley recognised
+- Session warm-up / start times from the event order; blank session times no longer written
+- Licence organisation / customer code can be set in **Settings**
+- **Clear draft** keeps the output folder; Settings has a **default output folder**
+- QTF can be viewed and edited; original SEF is copied into the built folder when present
+
+### Other
+- Home can check GitHub for a newer tester zip
+- Tester expiry unchanged: **19 September 2026**
+
+---
+
 ## 0.36 — 2026-08-22
 
 ### Build page
