@@ -22,13 +22,13 @@ On a release page, download:
 
 See the newest release for `V53MeetTools-*.zip` (single `V53MeetTools.exe`).
 
-The exe is a **time-limited tester build** (expires **19 September 2026**). It needs internet on first launch to confirm the date.
+The exe is a **time-limited tester build** (expires **19 October 2026**). It needs internet on first launch to confirm the date.
 
 ## Support
 
 Please include:
 
-1. Build version (shown in the window title, e.g. v0.38)
+1. Build version (shown in the window title, e.g. v0.41)
 2. What you were doing (which meet / conditions file if possible)
 3. What went wrong (screenshot of the Review pane helps)
 

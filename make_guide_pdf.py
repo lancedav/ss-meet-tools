@@ -50,11 +50,11 @@ def main() -> None:
     para("1. Unzip V53MeetTools-*.zip")
     para("2. Double-click V53MeetTools.exe (Python is not required)")
     para("3. First launch may take a few seconds. Allow it if Windows or antivirus asks.")
-    para("4. The window title shows the version (e.g. v0.38).")
+    para("4. The window title shows the version (e.g. v0.41).")
 
     heading("Tester expiry")
     para(
-        "This is a time-limited tester build. It stops on 19 September 2026. "
+        "This is a time-limited tester build. It stops on 19 October 2026. "
         "It checks the date over the internet (not the PC clock), "
         "so an internet connection is required to start."
     )

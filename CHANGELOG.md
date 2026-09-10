@@ -4,6 +4,23 @@ Tester builds for meet organisers. Download zips from [Releases](https://github.
 
 ---
 
+## 0.41 — 2026-09-10
+
+### Build / import
+- County packs such as DASA Short Course: schedule of events, HDW ages including **17/19** and **20&Over**, QT from “after 1 January”, QT to the closing date
+- Entry fee **£9** with **£12** for 800/1500; **Higher fee → Group 2** applies only to those races (other events stay Group 1)
+- **Masters times (Y/N)** means ranking times are accepted. It does **not** turn the meet into a masters championship. Only masters galas put every individual in Group 2
+- Consideration-time tables in the PDF become a QTF on import; the Conditions box accepts a **URL**
+- Programme rows we can number but not parse are listed as **Needed** in Review (event number kept)
+- Hints saved next to another pack in the same folder no longer overwrite this meet’s fields
+- **800m Freestyle** GDF is distance `800` / event code **5** (not a 4x200 relay). OPEN titles omit “Yrs”
+
+### Other
+- View schedule from Build
+- Tester expiry extended to **19 October 2026**
+
+---
+
 ## 0.38 — 2026-08-23
 
 ### Build / import
