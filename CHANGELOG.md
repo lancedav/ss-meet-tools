@@ -4,6 +4,19 @@ Tester builds for meet organisers. Download zips from [Releases](https://github.
 
 ---
 
+## 0.67 — 2026-12-02
+
+### Build / import
+- **Template meet folder** is kept on Import (not replaced by the CUMeet26 skeleton)
+- Last year’s folder **BEMeet25** is guessed as meet code **BE** for this year
+- Distance Time Trials: Sunday events are SportSystems **Group 2 (X)** so Friday and Sunday 400 Free are separate races
+- Session dates write as **DD/MM/YY**; Distance Time Trials name, age-at, venue, and session times from the pack
+
+### Other
+- Tester expiry unchanged: **31 December 2026**
+
+---
+
 ## 0.41 — 2026-09-10
 
 ### Build / import
