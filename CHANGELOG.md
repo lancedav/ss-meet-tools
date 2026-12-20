@@ -4,6 +4,22 @@ Tester builds for meet organisers. Download zips from [Releases](https://github.
 
 ---
 
+## 0.68 — 2026-12-20
+
+### Build / import
+- **QT to** is the entries closing date from the conditions (not the meet weekend on the cover)
+- Club vs distance fees: **£8.50** / **£12.00** for 800/1500; **Higher fee → Group 2** on those races
+- Level **3 and 4**: Edit times **Y** and Masters times **Y** unless the pack excludes them; Level **1 and 2** stay rankings-only (cannot edit)
+- Race for Regionals-style HDW (**09/11**, 12/13, 14/15, 16/OV) and ULT grid → `{code}{year}REV5.QTF` in the SEF
+- DASA Masters: unnumbered Session One/Two, HDW through **95/OV**
+- Last-year template year / age-at / QTF no longer overwrites this year’s pack
+- Meet-code guess skips small words (`Race for Regionals` is not RF)
+
+### Other
+- Tester expiry unchanged: **31 December 2026**
+
+---
+
 ## 0.67 — 2026-12-02
 
 ### Build / import
