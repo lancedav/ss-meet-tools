@@ -4,6 +4,13 @@ Tester builds for meet organisers. Download zips from [Releases](https://github.
 
 ---
 
+## 0.69 — 2026-12-20
+
+### Other
+- Tester expiry extended to **31 January 2027**
+
+---
+
 ## 0.68 — 2026-12-20
 
 ### Build / import
