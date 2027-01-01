@@ -4,6 +4,18 @@ Tester builds for meet organisers. Download zips from [Releases](https://github.
 
 ---
 
+## 0.70 — 2027-01-01
+
+### Build / import
+- 4x50 relays in a **50m** pool write GDF **4x1L** (not short-course 4x2L); 4x200 Free writes **800**
+- Masters HDW capped at **20** SportSystems session bands (**90/OV**, not 95/OV) so File Schedule can be edited
+- Import no longer keeps the previous pack’s name/code (Race for Regionals **CR** on a DASA Masters import)
+
+### Other
+- Tester expiry unchanged: **31 January 2027**
+
+---
+
 ## 0.69 — 2026-12-20
 
 ### Other
