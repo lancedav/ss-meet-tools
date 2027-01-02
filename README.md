@@ -28,7 +28,7 @@ The exe is a **time-limited tester build** (expires **31 January 2027**). It nee
 
 Please include:
 
-1. Build version (shown in the window title, e.g. v0.70)
+1. Build version (shown in the window title, e.g. v0.71)
 2. What you were doing (which meet / conditions file if possible)
 3. What went wrong (screenshot of the Review pane helps)
 

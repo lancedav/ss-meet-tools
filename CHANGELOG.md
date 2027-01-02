@@ -4,6 +4,18 @@ Tester builds for meet organisers. Download zips from [Releases](https://github.
 
 ---
 
+## 0.71 — 2027-01-02
+
+### Build / import
+- SEF `MEET.EDF` writes HDW age groups at byte **301** (SportSystems’ real slot; ours had been blank)
+- Team / relay fee (e.g. **£12**) from the pack is written on TM/TL
+- Masters 800/1500 keep the standard individual fee in IM/IL (not the distance fee)
+
+### Other
+- Tester expiry unchanged: **31 January 2027**
+
+---
+
 ## 0.70 — 2027-01-01
 
 ### Build / import
